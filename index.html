@@ -472,6 +472,11 @@
             transform: translateY(-5px);
             color: var(--secondary-color);
         }
+        .responsive-img{
+          width: 100%;
+          /* max-width: 400px; */
+          height: auto;
+        }
 
         /* --- Footer --- */
         footer {
@@ -534,8 +539,9 @@
         <section id="home" class="home-section">
             <div class="home-content">
                 <!-- Placeholder image from placehold.co -->
-                <img src="Indra photo.jpg" alt="Your Name" class="profile-photo">
-                <h1>Hi, I'm Indra Teja</h1>
+                <img src="Venkatrao_photo.jpeg" alt="Your Name" class="profile-photo">
+                <h1>Hi, I'm Venkatrao Veeravalli</h1>
+                <!-- <img src="Home.jpeg" alt="Your Name" width="400" height="500"> -->
                 <p class="tagline"><span id="typing-text"></span><span class="cursor">&nbsp;</span></p>
                 <div class="home-buttons">
                     <!-- Placeholder link for resume -->
@@ -550,15 +556,16 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-container">
                 <div class="about-text">
-                    <p>
-                        I am a recent Computer Science graduate with a strong passion for developing scalable web applications and a keen interest in cybersecurity. My goal is to leverage my skills in a challenging role where I can contribute to exciting projects and grow as a developer.
+                    <!-- <p>
+                        I'am a <b> UI/UX Designer </b> with <b>1 Year of Hands-on Experience </b> Creating intuitve, user-centered web and mobile App Experiences. Specializing in E-commerce, Social Media, and Finance sectors, I Transform complex ideas into clean, functional, and beautiful interfaces.
                     </p>
                     <p>
                         <strong>Key Strengths:</strong> Quick learner, effective problem-solver, and a collaborative team player.
                     </p>
                     <p>
                         <strong>Area of Interest:</strong> Full-Stack Web Development, Cloud Technologies, and Application Security.
-                    </p>
+                    </p> -->
+                    <img src="About.jpeg" alt="Your Name" class="responsive-img">
                 </div>
             </div>
         </section>
@@ -601,7 +608,7 @@
             <h2 class="section-title">My Projects</h2>
             <div class="projects-grid">
                 <!-- Project 1 -->
-                <div class="project-card">
+                <!-- <div class="project-card">
                     <img src="Restaurant_pic.png" alt="Project 1 Screenshot">
                     <div class="project-info">
                         <h3>Sample Restaurant Landing page</h3>
@@ -613,9 +620,9 @@
                         </div>
                     </div>
                 </div>
-
+            
                 <!-- Project 2 -->
-                <div class="project-card">
+                <!-- <div class="project-card">
                     <img src="banking.webp" alt="Project 2 Screenshot">
                     <div class="project-info">
                         <h3>Simple Banking Management System</h3>
@@ -627,12 +634,12 @@
                             </a>
                             <a href="#" target="#"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
-                    </div>
-                </div>
+                    </div> -->
+                <!-- </div> -->
 
-                
+                <img src="Projects.jpeg" alt="Your Name" class="responsive-img">
                  <!-- Project 3 -->
-                <div class="project-card">
+                <!-- <div class="project-card">
                     <img src="" alt="Project 3 Screenshot">
                     <div class="project-info">
                         <h3>ToDo App</h3>
@@ -642,7 +649,7 @@
                             <a href="#" target="_blank"><i class="fab fa-github"></i> Code</a>
                             <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
                         </div>
-                    </div>
+                    </div> --> 
                  </div>
                 
 
@@ -673,16 +680,17 @@
         <section id="contact" class="contact-section content-section">
             <h2 class="section-title">Get In Touch</h2>
             <p>I'm currently open to new opportunities and would love to hear from you. Feel free to reach out via email or connect with me on social media!</p>
-            <a href="mailto:indraattimalla@gmail.com" class="btn btn-primary">Email Me <i class="fas fa-paper-plane"></i></a>
+            <a href="mailto:veeravallivenkatrao8@gmail.com" class="btn btn-primary">Email Me <i class="fas fa-paper-plane"></i></a><br><br>
+            <img src="Contact.jpeg" alt="Your Name" class="responsive-img">
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/indra-teja-attimalla" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/indra-teja" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/veeravalli venkatrao" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Venkatarao057" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 by Indra Teja. All rights reserved.</p>
+        <p>&copy; 2025 All Rights reserved @veeravalli venkatrao.</p>
     </footer>
 
     <script>
@@ -749,7 +757,7 @@
             const typingTextSpan = document.getElementById('typing-text');
             const cursorSpan = document.querySelector('.cursor');
 
-            const textArray = ["Aspiring Software Developer", "Web Developer","Aspiring Cybersecurity Enthusiast"];
+            const textArray = ["UI/UX Designer"];
             const typingDelay = 100;
             const erasingDelay = 50;
             const newTextDelay = 2000; // Delay before starting to type a new text
